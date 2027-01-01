@@ -274,7 +274,7 @@ Interface wlan0
     }
 ```
 
-If you're using [Toolshed](https://github.com/fhunleth/toolshed), try running
+If you're using [Toolshed](https://github.com/elixir-toolshed/toolshed), try running
 the following:
 
 ```elixir
